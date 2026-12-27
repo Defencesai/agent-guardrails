@@ -73,3 +73,14 @@ Anything the policy does not name is refused. A misspelt rule raises an error at
 Run the tests with `python -m unittest discover -s tests`.
 
 Made by [Defences.ai](https://defences.ai). Licensed under Apache 2.0. Report security problems using [SECURITY.md](SECURITY.md).
+
+---
+
+## Defences.ai Enterprise & Nexus Runtime
+
+This repository is part of the **Defences.ai Open-Core Security Stack** ([github.com/Defencesai](https://github.com/Defencesai)) — 18 zero-dependency, Apache-2.0 security engines, benchmarks, and governance tools for autonomous AI.
+
+- **Free & Open-Core:** Single-node libraries, CLI tools, and public benchmarks live here under Apache-2.0.
+- **Defences.ai Enterprise & Nexus Runtime Pro:** Multi-agent fleet policy control, SOC2 / ISO-42001 / EU AI Act compliance packs, 250+ enterprise red-team probe packs, and managed SIEM/SOAR streaming.
+
+**Website:** [https://defences.ai](https://defences.ai) · **Enterprise & Security Lab:** [info@defences.ai](mailto:info@defences.ai)
