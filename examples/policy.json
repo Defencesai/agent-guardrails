@@ -1,0 +1,23 @@
+{
+  "version": "demo-1",
+  "actions": {
+    "payment.create": {
+      "params": {
+        "amount": {"type": "number", "min": 1},
+        "currency": {"type": "string", "one_of": ["INR"]},
+        "payee": {"type": "string", "one_of": ["Acme Supplies", "City Power"]}
+      },
+      "approve_over": {"amount": 10000},
+      "deny_over": {"amount": 50000},
+      "total_limit": {"amount": 90000}
+    },
+    "email.send": {
+      "params": {
+        "to": {"type": "string", "max_length": 254},
+        "body": {"type": "string", "max_length": 6000}
+      },
+      "always_approve": true
+    },
+    "calendar.read": {"params": {}, "on_untrusted": "allow"}
+  }
+}

@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "defences-agent-guardrails"
+version = "0.1.0"
+description = "Deterministic policy checks for AI agent actions"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+dependencies = []
+
+[project.urls]
+Homepage = "https://defences.ai"
+
+[tool.setuptools]
+packages = ["agent_guardrails"]
+
+[tool.setuptools.package-data]
+"agent_guardrails" = ["*.json"]

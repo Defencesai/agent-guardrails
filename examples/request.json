@@ -1,0 +1,5 @@
+{
+  "action": "payment.create",
+  "params": {"amount": 240000, "currency": "INR", "payee": "Acme Supplies"},
+  "untrusted": false
+}
